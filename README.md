@@ -4,8 +4,7 @@
 
 ### Final-Year CSE Student · Java / Spring Boot &amp; Next.js Developer
 
-Building secure, full-stack web applications with **Java 21, Spring Boot, PostgreSQL, and Next.js / TypeScript**.<br>
-Currently seeking **Software Engineering Internship** opportunities (Dhaka / Remote) starting **February 2027**.
+Building secure, full-stack web applications with **Java 21, Spring Boot, PostgreSQL, and Next.js / TypeScript**.
 
 <p>
   <a href="mailto:mahfuz.lijohn@gmail.com">
@@ -35,6 +34,17 @@ Currently seeking **Software Engineering Internship** opportunities (Dhaka / Rem
 | **CHIP-8 Emulator** (`chip8_Emulator`) | C++ | Complete CHIP-8 virtual machine and emulator built from scratch | [Repo](https://github.com/Lijohn50/chip8_Emulator) |
 | **Dhaka Footpath Fury** (`Dhaka-foothpath-fury`) | JavaScript | Browser-based arcade game themed around Dhaka street navigation | [Repo](https://github.com/Lijohn50/Dhaka-foothpath-fury) |
 | **Task Manager CLI** (`Console_Based_Task_Management_System`) | Go | Lightweight console-based task management utility written in Go | [Repo](https://github.com/Lijohn50/Console_Based_Task_Management_System) |
+
+---
+
+## Problem Solving
+
+Practicing Data Structures &amp; Algorithms across online judges:
+
+- **CodeChef:** [mundungus_221](https://www.codechef.com/users/mundungus_221)
+- **Codeforces:** [Lijohn23](https://codeforces.com/profile/Lijohn23)
+- **VJudge:** [lijohn50](https://vjudge.net/user/lijohn50)
+- **Beecrowd:** [1025084](https://judge.beecrowd.com/en/profile/1025084)
 
 ---
 
@@ -86,13 +96,4 @@ Currently seeking **Software Engineering Internship** opportunities (Dhaka / Rem
 
 - Strengthening backend engineering practices: **CI/CD (GitHub Actions), Flyway migrations, OpenAPI/Swagger, and automated testing**
 - Deepening **Java / Spring Boot**, SQL performance, and **Data Structures &amp; Algorithms**
-- Preparing for **Software Engineer / Backend / Full-Stack Internships** in **February 2027**
-
-<p align="center">
-  <sub>Problem solving practice:
-    <a href="https://www.codechef.com/users/mundungus_221">CodeChef</a> ·
-    <a href="https://codeforces.com/profile/Lijohn23">Codeforces</a> ·
-    <a href="https://vjudge.net/user/lijohn50">VJudge</a> ·
-    <a href="https://judge.beecrowd.com/en/profile/1025084">Beecrowd</a>
-  </sub>
-</p>
+- Building reliable, containerized full-stack systems with **Docker** and **PostgreSQL**
