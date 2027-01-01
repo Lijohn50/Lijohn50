@@ -4,8 +4,7 @@
 
 ### Final-Year CSE Student · Java / Spring Boot &amp; Next.js Developer
 
-Building secure, full-stack web applications with **Java 21, Spring Boot, PostgreSQL, and Next.js / TypeScript**.<br>
-Currently seeking **Software Engineering Internship** opportunities (Dhaka / Remote) starting **February 2027**.
+Building secure, full-stack web applications with **Java 21, Spring Boot, PostgreSQL, and Next.js / TypeScript**.
 
 <p>
   <a href="mailto:mahfuz.lijohn@gmail.com">
@@ -97,4 +96,4 @@ Practicing Data Structures &amp; Algorithms across online judges:
 
 - Strengthening backend engineering practices: **CI/CD (GitHub Actions), Flyway migrations, OpenAPI/Swagger, and automated testing**
 - Deepening **Java / Spring Boot**, SQL performance, and **Data Structures &amp; Algorithms**
-- Preparing for **Software Engineer / Backend / Full-Stack Internships** in **February 2027**
+- Building reliable, containerized full-stack systems with **Docker** and **PostgreSQL**
