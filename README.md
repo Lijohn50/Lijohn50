@@ -42,20 +42,10 @@ Currently seeking **Software Engineering Internship** opportunities (Dhaka / Rem
 
 Practicing Data Structures &amp; Algorithms across online judges:
 
-<p align="center">
-  <a href="https://www.codechef.com/users/mundungus_221">
-    <img src="https://img.shields.io/badge/CodeChef-mundungus__221-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" />
-  </a>
-  <a href="https://codeforces.com/profile/Lijohn23">
-    <img src="https://img.shields.io/badge/Codeforces-Lijohn23-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" />
-  </a>
-  <a href="https://vjudge.net/user/lijohn50">
-    <img src="https://img.shields.io/badge/VJudge-lijohn50-2F4F4F?style=for-the-badge&logo=code&logoColor=white" alt="VJudge" />
-  </a>
-  <a href="https://judge.beecrowd.com/en/profile/1025084">
-    <img src="https://img.shields.io/badge/Beecrowd-1025084-26A65B?style=for-the-badge&logo=codersrank&logoColor=white" alt="Beecrowd" />
-  </a>
-</p>
+- **CodeChef:** [mundungus_221](https://www.codechef.com/users/mundungus_221)
+- **Codeforces:** [Lijohn23](https://codeforces.com/profile/Lijohn23)
+- **VJudge:** [lijohn50](https://vjudge.net/user/lijohn50)
+- **Beecrowd:** [1025084](https://judge.beecrowd.com/en/profile/1025084)
 
 ---
 
